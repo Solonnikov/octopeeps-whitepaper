@@ -44,7 +44,7 @@ Every $FATH paid for Bocto Pro is sent to the burn address `0x000000000000000000
 
 ### How to earn $FATH
 
-Staking has ended, but $FATH is still earned by beating the Raid Boss in Discord, winning in the on-chain casino, and through community giveaways, raffles and campaigns. These pay out from the community treasury, not from new supply.
+Staking has ended, but $FATH is still earned by beating the Raid Boss in Discord, winning in the on-chain casino, voting for Bocto on top.gg, and through community giveaways, raffles and campaigns. These pay out from the community treasury, not from new supply.
 
 ### How to buy $FATH
 
