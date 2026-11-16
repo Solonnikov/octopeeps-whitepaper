@@ -34,13 +34,19 @@ This is a quirk of the contract, not hidden supply. The 50,000,000 minted at dep
 
 * The on-chain casino - Loot Cave, Coin Toss, Dice Den, Fortune Wheel and Derby Dash all run on $FATH: <https://octopeeps.com/play>
 * Raid Boss - community boss hunts in Discord, with $FATH rewards
-* Bocto - pay for Bocto Pro in $FATH, and every $FATH paid is burned: <https://bocto.app/en/pricing>
+* Bocto - pay for Bocto Pro in $FATH, and every $FATH paid is burned on the monthly Burn Day: <https://bocto.app/en/pricing>
 * Badges - the FATH Millionaire badge for holders of 1,000,000 or more: <https://octopeeps.com/dapps/tba>
 * Raffle Market - buy raffle tickets
 
-### Bocto Pro payments are burned
+### Monthly Burn Day
 
-Every $FATH paid for Bocto Pro is sent to the burn address `0x000000000000000000000000000000000000dEaD`, where nobody, including the team, can ever move it. Each server that pays for Pro in $FATH takes those tokens out of circulation for good. Card and other crypto payments are not affected. Every burn will be listed here with its transaction.
+On the 1st of every month the team burns the $FATH that came in from the community the month before:
+
+* Bocto Pro - every $FATH paid for a Pro subscription
+* Raffle Market - every $FATH spent on tickets
+* Casino - the 1% platform fee taken from every bet. The rest of each bet stays in the game's bankroll, which pays the winners.
+
+It all goes to the burn address `0x000000000000000000000000000000000000dEaD`, where nobody, including the team, can ever move it. Card and other crypto payments for Bocto Pro are not affected. The first Burn Day is 1 December 2026, and every burn will be listed here with its transaction.
 
 ### How to earn $FATH
 
