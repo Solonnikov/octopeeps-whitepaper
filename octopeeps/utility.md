@@ -9,8 +9,6 @@ We want to give our community value behind our cool NFTs. That's why OctoPeeps b
 
 ### **Games**
 
-Our on-chain casino runs on $FATH - Loot Cave, Coin Toss, Dice Den, Fortune Wheel and Derby Dash, plus a POL Fortune Wheel: <https://octopeeps.com/play>
-
 [Raid Boss](../utilities/raid-boss.md) is our community boss hunt in Discord. Fight the boss with the crew, earn Abyssal Shards and $FATH rewards.
 
 [Peep Duel](../utilities/peep-duel.md) is the daily vote: two Kiddos go head to head and the server picks a winner.

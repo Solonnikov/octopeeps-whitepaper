@@ -32,7 +32,6 @@ This is a quirk of the contract, not hidden supply. The 50,000,000 minted at dep
 
 ### What $FATH is used for
 
-* The on-chain casino - Loot Cave, Coin Toss, Dice Den, Fortune Wheel and Derby Dash all run on $FATH: <https://octopeeps.com/play>
 * Raid Boss - community boss hunts in Discord, with $FATH rewards
 * Bocto - pay for Bocto Pro in $FATH, and every $FATH paid is burned on the monthly Burn Day: <https://bocto.app/en/pricing>
 * Badges - the FATH Millionaire badge for holders of 1,000,000 or more: <https://octopeeps.com/dapps/tba>
@@ -44,13 +43,13 @@ On the 1st of every month the team burns the $FATH that came in from the communi
 
 * Bocto Pro - every $FATH paid for a Pro subscription
 * Raffle Market - every $FATH spent on tickets
-* Casino - the 1% platform fee taken from every bet. The rest of each bet stays in the game's bankroll, which pays the winners.
+* On-chain games - the 1% platform fee from bets placed before the games closed in November 2026
 
 It all goes to the burn address `0x000000000000000000000000000000000000dEaD`, where nobody, including the team, can ever move it. Card and other crypto payments for Bocto Pro are not affected. The first Burn Day is 1 December 2026, and every burn will be listed here with its transaction.
 
 ### How to earn $FATH
 
-Staking has ended, but $FATH is still earned by beating the Raid Boss in Discord, winning in the on-chain casino, voting for Bocto on top.gg, and through community giveaways, raffles and campaigns. These pay out from the community treasury, not from new supply.
+Staking has ended, but $FATH is still earned by beating the Raid Boss in Discord, voting for Bocto on top.gg, and through community giveaways, raffles and campaigns. These pay out from the community treasury, not from new supply.
 
 ### How to buy $FATH
 

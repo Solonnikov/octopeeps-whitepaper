@@ -42,4 +42,4 @@ Soft staking, per NFT per day:
 
 ### Can I still earn $FATH?
 
-Yes, just not by staking. $FATH is still earned through Raid Boss hunts, the on-chain casino, raffles, giveaways and community campaigns. These pay out from the community treasury rather than from new supply.
+Yes, just not by staking. $FATH is still earned through Raid Boss hunts, raffles, giveaways and community campaigns. These pay out from the community treasury rather than from new supply.

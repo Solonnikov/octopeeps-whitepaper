@@ -1,7 +1,7 @@
 ---
 description: >-
   OctoPeeps is a community-driven NFT universe on Polygon: a fixed-supply token,
-  an on-chain casino, a Discord boss hunt, ERC-6551 smart wallets with soulbound
+  a Discord boss hunt, ERC-6551 smart wallets with soulbound
   badges, and the Bocto and Octopin products.
 ---
 
@@ -16,7 +16,7 @@ description: >-
 
 **OctoPeeps is a community-driven project** with a technology-driven community, in love with arts, games and communications, that helps to preserve the environment and investigates blockchain and web3 features. Each OctoPeeps NFT grants access to members-only benefits.
 
-Since 2022 the project has grown well past the art: a token with a permanently fixed supply, an on-chain casino, a Discord boss hunt, smart wallets and soulbound badges, and [products](products/README.md) used well outside the community - Bocto, Bocto Gate, Bocto VPN and Octopin.
+Since 2022 the project has grown well past the art: a token with a permanently fixed supply, a Discord boss hunt, smart wallets and soulbound badges, and [products](products/README.md) used well outside the community - Bocto, Bocto Gate, Bocto VPN and Octopin.
 
 ### 🌄 Philosophy, mission, and principles
 
