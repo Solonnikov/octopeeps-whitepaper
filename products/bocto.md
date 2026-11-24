@@ -25,9 +25,17 @@ Vote Rewards is part of Token Tools too, free for every server and off until an 
 
 Bocto is not only for servers. Anyone can add Bocto to their own Discord account and use the `/bocto` command in any server, DM or group chat, even where Bocto is not installed. The first personal feature is the wallet: check your balance, get your deposit address, tip anyone and withdraw to your own wallet. A person who is tipped for the first time gets a Claim button, and no wallet is created and no funds move until they click it. You can also look up any coin's price, 24h change, market cap and volume with `/bocto price`, and see what a simple transfer costs on each supported chain right now with `/bocto gas`. With `/bocto watch` Bocto keeps an eye on your verified wallets, one EVM wallet on Ethereum, Base, Polygon, BNB Chain and Arbitrum and one Solana wallet, and sends you a DM when tokens, NFTs or coins arrive. You choose what to watch and a minimum value, and spam tokens are filtered out. More personal tools will follow.
 
+### Bocto Rescue (beta)
+
+When a wallet is hacked, a sweeper bot usually grabs any gas sent to it, so the NFTs and tokens still inside are stuck. Bocto Rescue moves them out to a safe wallet on Polygon in one transaction, up to 100 NFTs and tokens per rescue. Bocto pays the gas, so the hacked wallet never receives any and the bot has nothing to take. The hacked wallet's key signs the rescue in your browser and is never sent to Bocto. A rescue costs $29 and is charged only if it moves something. Polygon is supported today, with Ethereum and Base next. During the beta, ask on the Bocto Discord for access. Start at <https://bocto.app/personal/rescue>.
+
 ### Task Manager
 
 A task board for small teams, right inside Discord. Create, assign and complete tasks with slash commands or from the dashboard, and Bocto posts every update to your task channel. Free servers can add 2 team members, Bocto Pro raises that to 10.
+
+### Languages
+
+The bocto.app dashboard is available in English, German, Spanish, French and Italian. Pick a language from the menu at the top and the dashboard switches with it. More languages will follow.
 
 ### Links
 
