@@ -11,4 +11,4 @@ OctoPeeps is not only a collection. The team builds and runs software that is us
 * [Bocto](bocto.md) - Discord bot for web3 communities
 * [Bocto Gate](bocto-gate.md) - token gating for Telegram, on any chain
 * [Bocto VPN](bocto-vpn.md) - VPN subscriptions over Telegram
-* [Octopin](octopin.md) - IPFS pinning built for NFT communities
+* [Octopin](octopin.md) - IPFS pinning with unlimited bandwidth
