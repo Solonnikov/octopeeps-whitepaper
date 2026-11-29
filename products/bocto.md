@@ -13,7 +13,7 @@ It is a product of the OctoPeeps team, and **$FATH is accepted for subscriptions
 
 ### Bocto Pro
 
-One subscription per server unlocks the Pro tier of every Bocto plugin, for **$9 a month or $90 a year**. Pay by card, or in crypto including $FATH, for a month or up to a year at a time. Every $FATH paid for Pro is sent to the burn address, see [$FATH](../utilities/fath.md). Everything that was free stays free. Pro servers can also give the bot their own name and avatar, shown on every message it posts in that server.
+One subscription per server unlocks the Pro tier of every Bocto plugin, for **$9 a month or $90 a year**. Pay by card, or in crypto including $FATH, for a month or up to a year at a time. Every $FATH paid for Pro is sent to the burn address, see [$FATH](../utilities/fath.md). Everything that was free stays free. Any server admin can pay for Pro, not only the owner: the admin who pays manages the plan, and the server shows who sponsors it. Pro servers can also give the bot their own name and avatar, shown on every message it posts in that server.
 
 ### Token Tools
 
