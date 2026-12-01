@@ -47,6 +47,12 @@ On the 1st of every month the team burns the $FATH that came in from the communi
 
 It all goes to the burn address `0x000000000000000000000000000000000000dEaD`, where nobody, including the team, can ever move it. Card and other crypto payments for Bocto Pro are not affected. The first Burn Day is 1 December 2026, and every burn will be listed here with its transaction.
 
+#### Burn history
+
+| Month | Burned | Bocto Pro | Raffle Market | Casino fees | Transactions |
+| --- | --- | --- | --- | --- | --- |
+| November 2026 | 1,037,782 | 1,027,226 | 0 | 10,556 | [0x1daf…05dc](https://polygonscan.com/tx/0x1daf52ca0fda9332018ba7d46eab4184279e79505426f6bcda870c21201d05dc), [0x9ac2…a1cf](https://polygonscan.com/tx/0x9ac26fca3d9ddf52c17f61664c1654ac2223e9a98d5183b3dc9034a53dbca1cf) |
+
 ### How to earn $FATH
 
 Staking has ended, but $FATH is still earned by beating the Raid Boss in Discord, voting for Bocto on top.gg, and through community giveaways, raffles and campaigns. These pay out from the community treasury, not from new supply.
