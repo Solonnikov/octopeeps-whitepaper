@@ -33,7 +33,7 @@ This is a quirk of the contract, not hidden supply. The 50,000,000 minted at dep
 ### What $FATH is used for
 
 * Raid Boss - community boss hunts in Discord, with $FATH rewards
-* Bocto - pay for Bocto Pro in $FATH, and every $FATH paid is burned on the monthly Burn Day, apart from referral shares: <https://bocto.app/en/pricing>
+* Bocto - pay for Bocto Pro in $FATH, and every $FATH paid is burned on the monthly Burn Day, apart from referral shares and the Holder Rewards share: <https://bocto.app/en/pricing>
 * Badges - the FATH Millionaire badge for holders of 1,000,000 or more: <https://octopeeps.com/dapps/tba>
 * Raffle Market - buy raffle tickets
 
@@ -41,7 +41,7 @@ This is a quirk of the contract, not hidden supply. The 50,000,000 minted at dep
 
 On the 1st of every month the team burns the $FATH that came in from the community the month before:
 
-* Bocto Pro - every $FATH paid for a Pro subscription, minus the referral share paid in $FATH to whoever brought the server
+* Bocto Pro - every $FATH paid for a Pro subscription, minus the referral share paid in $FATH to whoever brought the server and, for payments from January 2027, the 10% that goes to holders through [Holder Rewards](holder-rewards.md)
 * Raffle Market - every $FATH spent on tickets
 * On-chain games - the 1% platform fee from bets placed before the games closed in November 2026
 

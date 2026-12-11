@@ -22,6 +22,7 @@
 
 ## Utilities
 
+* [Holder Rewards](utilities/holder-rewards.md)
 * [$FATH](utilities/fath.md)
 * [$OCTO](utilities/octo.md)
 * [Raid Boss](utilities/raid-boss.md)
