@@ -11,6 +11,8 @@ Octopin is our IPFS pinning service, built in 2026 for NFT projects, apps and ar
 
 It gives collection creators real IPFS storage with CIDs that resolve everywhere they need to - OpenSea, MetaMask and public gateways - with unlimited bandwidth on every paid plan and a free plan with 1 GB and 500 files.
 
+Pay by card, or prepay any paid plan in crypto (USDT, USDC, BTC, ETH, SOL and 100+ other coins) for 1, 3 or 12 months, with 12 months for the price of 10. Crypto periods never renew on their own.
+
 We use it ourselves: OctoPeeps NFT metadata is pinned on Octopin and served through gateway.octopin.app.
 
 * Website: <https://octopin.app>
