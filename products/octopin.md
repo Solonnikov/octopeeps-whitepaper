@@ -13,6 +13,10 @@ It gives collection creators real IPFS storage with CIDs that resolve everywhere
 
 Pay by card, or prepay any paid plan in crypto (USDT, USDC, BTC, ETH, SOL and 100+ other coins) for 1, 3 or 12 months, with 12 months for the price of 10. Crypto periods never renew on their own.
 
+### Invite a friend
+
+Every Octopin account has an invite link. When someone joins through it and makes their first full payment, both sides get **$5 of credit** off their Octopin bill, which is a free month of the Hobby plan. It is account credit, not a cash payout: it comes off the next card invoice or adds days to a plan paid in crypto. Up to 12 credits a year. Details: <https://octopin.app/invite>
+
 We use it ourselves: OctoPeeps NFT metadata is pinned on Octopin and served through gateway.octopin.app.
 
 * Website: <https://octopin.app>

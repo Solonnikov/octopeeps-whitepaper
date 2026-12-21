@@ -49,6 +49,6 @@ Servers can pay for Bocto Pro in $FATH. From January 2027, 10% of that $FATH goe
 
 **Is anything guaranteed?**
 
-No. Rewards depend fully on what the products earn. A month with no positive net has a pool of $0. The pool grows when the products grow, so the best way to grow it is to use them and bring others: run Bocto in your server, pin with Octopin, invite a community that needs them.
+No. Rewards depend fully on what the products earn. A month with no positive net has a pool of $0. The pool grows when the products grow, so the best way to grow it is to use them and bring others: run Bocto in your server, pin with Octopin, invite a community that needs them. Both products make that easy: [Bocto Referrals](../products/bocto.md) pays a share of what a referred server pays, and an [Octopin invite](../products/octopin.md) gives you and the person you invite $5 of credit each.
 
 <https://octopeeps.com/rewards>
