@@ -21,7 +21,7 @@ Anyone with a Bocto account can share a referral link from the Referrals tab of 
 
 ### Token Tools
 
-Bocto also runs community payouts straight from Discord: tipping, rain, airdrops and raffles, with payouts to verified external wallets. Free on every plan, server admins can also switch on `/price` for any coin's price and `/gas` for what a transfer costs on each chain right now, shown privately or shared in the channel. The Guard plugin adds cross-server user flagging on top of moderation.
+Bocto also runs community payouts straight from Discord: tipping, rain, airdrops and raffles, with payouts to verified external wallets. Free on every plan, server admins can also switch on `/price` for any coin's price and `/gas` for what a transfer costs on each chain right now, shown privately or shared in the channel. The Guard plugin adds cross-server user flagging on top of moderation, and a honeypot channel that removes spam bots and hacked accounts the moment they post in it.
 
 Vote Rewards is part of Token Tools too, free for every server and off until an admin turns it on. A server connects its top.gg listing, and when a member votes Bocto can post a thank-you, DM the voter, give a voter role and pay tokens from the server's community wallet, with a daily cap and anti-farm rules and no fee on payouts. Bocto Pro adds bot listing votes, a custom thank-you, vote reminders, a streak bonus and a monthly top voters leaderboard. OctoPeeps members already earn $FATH this way by voting for Bocto.
 
