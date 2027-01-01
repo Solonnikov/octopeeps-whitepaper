@@ -43,6 +43,7 @@ On the 1st of every month the team burns the $FATH that came in from the communi
 
 * Bocto Pro - every $FATH paid for a Pro subscription, minus the referral share paid in $FATH to whoever brought the server and, for payments from January 2027, the 10% that goes to holders through [Holder Rewards](holder-rewards.md)
 * Raffle Market - every $FATH spent on tickets
+* Raid relics - every $FATH paid to recharge a relic in the Raid Boss game, from January 2027
 * On-chain games - the 1% platform fee from bets placed before the games closed in November 2026
 
 It all goes to the burn address `0x000000000000000000000000000000000000dEaD`, where nobody, including the team, can ever move it. Card and other crypto payments for Bocto Pro are not affected. The first Burn Day is 1 December 2026, and every burn will be listed here with its transaction.
