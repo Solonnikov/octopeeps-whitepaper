@@ -52,6 +52,7 @@ It all goes to the burn address `0x000000000000000000000000000000000000dEaD`, wh
 | Month | Burned | Bocto Pro | Raffle Market | Casino fees | Transactions |
 | --- | --- | --- | --- | --- | --- |
 | November 2026 | 1,037,782 | 1,027,226 | 0 | 10,556 | [0x1daf…05dc](https://polygonscan.com/tx/0x1daf52ca0fda9332018ba7d46eab4184279e79505426f6bcda870c21201d05dc), [0x9ac2…a1cf](https://polygonscan.com/tx/0x9ac26fca3d9ddf52c17f61664c1654ac2223e9a98d5183b3dc9034a53dbca1cf) |
+| December 2026 | 1,529,900 | 1,529,900 | 0 | 0 | [0x99a7…0be9](https://polygonscan.com/tx/0x99a742f8b8185b4d144bc853afdb9cf8b878f20ccaebfde8bfc11db72d2e0be9) |
 
 ### How to earn $FATH
 
